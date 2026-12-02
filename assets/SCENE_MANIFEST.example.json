@@ -1,0 +1,43 @@
+{
+  "target": "game",
+  "objects": [
+    {
+      "name": "Prop_Body",
+      "tris": 4820,
+      "nonmanifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_verts": 0,
+      "ngons": 2,
+      "scale": [1, 1, 1],
+      "uv_maps": 1,
+      "material_slots": 2,
+      "empty_material_slots": 0,
+      "max_influences": 3,
+      "ground_z": 0,
+      "floating": false,
+      "overlaps": [],
+      "data_maps_srgb": [],
+      "missing_textures": []
+    },
+    {
+      "name": "Prop_Handle",
+      "tris": 960,
+      "nonmanifold_edges": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_verts": 0,
+      "ngons": 0,
+      "scale": [1, 1, 1],
+      "uv_maps": 1,
+      "material_slots": 1,
+      "empty_material_slots": 0,
+      "max_influences": 0,
+      "ground_z": 0.4,
+      "floating": false,
+      "overlaps": [],
+      "data_maps_srgb": [],
+      "missing_textures": []
+    }
+  ]
+}
